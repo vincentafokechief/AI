@@ -1,0 +1,9 @@
+{
+  "taxCode": "development_levy",
+  "levyAmount": 6000,
+  "frequency": "annual",
+  "version": "v1",
+  "exemptions": {
+    "entityType": ["business"]
+  }
+}
