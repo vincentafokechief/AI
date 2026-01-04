@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+**/.dart_tool/
+**/build/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+npm-debug.log
+yarn-error.log

@@ -1,0 +1,10 @@
+{
+  "taxCode": "personal_income_tax",
+  "bands": [
+    { "upTo": 800000, "rate": 0 },
+    { "upTo": 2500000, "rate": 0.15 },
+    { "upTo": 50000000, "rate": 0.25 }
+  ],
+  "frequency": "annual",
+  "version": "v1"
+}

@@ -1,0 +1,10 @@
+{
+  "taxCode": "vat",
+  "flatRate": 0.075,
+  "frequency": "monthly",
+  "version": "v1",
+  "exemptions": {
+    "entityType": ["individual"],
+    "maxRevenue": 25000000
+  }
+}
